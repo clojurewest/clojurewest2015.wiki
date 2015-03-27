@@ -1,0 +1,18 @@
+This wiki page is for suggestions for Clojure/West 2015 "Unsessions". Unsessions give you the opportunity to propose your own topics and find others with similar interests. We'll have several rooms available at the conference hotel ([Embassy Suites](http://embassysuites3.hilton.com/en/hotels/oregon/embassy-suites-portland-downtown-PDXPSES/index.html)) on the night of Monday, April 20th.
+
+* When: Monday April 20th, 7-10 pm (1 hour slots)
+* Where: Embassy Suites Portland Downtown
+* Equipment: A projector will be available in each of the provided rooms. You supply the brainssss.
+
+Please add topics below or note your interest for existing ones. We plan to prioritize the scheduling of rooms and times by interest.
+
+---
+Submission template:
+
+## [TITLE]
+
+* **Hosted by:** [NAME-OR-TWITTER]
+* **Description:** [DESCRIPTION]
+* **Interest:** [LIST OF TWITTER IDS]
+
+---
