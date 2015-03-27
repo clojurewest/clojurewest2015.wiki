@@ -23,3 +23,11 @@ Submission template:
 * **Hosted by:** @bhauman
 * **Description:** An informal question and answer session, which will default to a detailed run through of figwheel's current feature set and strategies for working with it.
 * **Interest:** @mattoquist @bhagany @tcrawley @juliobarros
+
+---
+
+## test.check
+
+* **Hosted by:** @gfredericks_
+* **Description:** Anything from general usage intro, explanation of internals, future design discussion, depending on interest
+* **Interest:** 
