@@ -17,6 +17,14 @@ Submission template:
 
 ---
 
+## ClojureBridge Q&A
+
+* **Hosted by:** @yokolet and @kf
+* **Description:** TBD
+* **Interest:**
+
+---
+
 ## Simulation Testing: Up and Running
 
 * **Hosted by:** @rkneufeld
