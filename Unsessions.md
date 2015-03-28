@@ -29,7 +29,7 @@ Submission template:
 
 * **Hosted by:** @rkneufeld
 * **Description:** In this session you’ll learn the basics of Simulation Testing as we build a Simulant suite against a simple, existing application. When we’re all done, you should have a basic idea of how Simulant works, and how you would approach building a simulation test for your own system.
-* **Interest:** @eigenhombre
+* **Interest:** @eigenhombre @xpe
 
 ---
 
@@ -38,7 +38,7 @@ Submission template:
 
 * **Hosted by:** @bhauman
 * **Description:** An informal question and answer session, which will default to a detailed run through of figwheel's current feature set and strategies for working with it.
-* **Interest:** @mattoquist @bhagany @tcrawley @juliobarros @jcrossley3 @eigenhombre @colinfleming
+* **Interest:** @mattoquist @bhagany @tcrawley @juliobarros @jcrossley3 @eigenhombre @colinfleming @xpe
 
 ---
 
