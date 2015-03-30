@@ -38,7 +38,7 @@ Submission template:
 
 * **Hosted by:** @bhauman
 * **Description:** An informal question and answer session, which will default to a detailed run through of figwheel's current feature set and strategies for working with it.
-* **Interest:** @mattoquist @bhagany @tcrawley @juliobarros @jcrossley3 @eigenhombre @colinfleming @xpe
+* **Interest:** @mattoquist @bhagany @tcrawley @juliobarros @jcrossley3 @eigenhombre @colinfleming @xpe @elangoc
 
 ---
 
@@ -46,7 +46,7 @@ Submission template:
 
 * **Hosted by:** @gfredericks_
 * **Description:** Anything from general usage intro, explanation of internals, future design discussion, depending on interest
-* **Interest:** @rbxbx @colinfleming @bhagany @xpe @danoyoung
+* **Interest:** @rbxbx @colinfleming @bhagany @xpe @danoyoung @elangoc
 
 --- 
 
@@ -62,7 +62,7 @@ Submission template:
 
 * **Hosted by:** @colinfleming
 * **Description:** Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** 
+* **Interest:** @elangoc
 
 ---
 
