@@ -29,7 +29,7 @@ Submission template:
 
 * **Hosted by:** @rkneufeld
 * **Description:** In this session you’ll learn the basics of Simulation Testing as we build a Simulant suite against a simple, existing application. When we’re all done, you should have a basic idea of how Simulant works, and how you would approach building a simulation test for your own system.
-* **Interest:** @eigenhombre @xpe
+* **Interest:** @eigenhombre @xpe @snootymonkey
 
 ---
 
@@ -70,5 +70,5 @@ Submission template:
 
 * **Hosted by:** [@marioaquino](https://github.com/marioaquino) ([Twitter](https://twitter.com/marioaquino))
 * **Description:** What is it like to work for a software product company that doesn't have an office? The discussion will start with an experience report from working at [Outpace](http://outpace.com) for the last year and will include a discussion of the tech involved in 100% remote-pairing, collaboration with business experts, clouds, and funny-hat parties. Experiences from developers working at other 100%-remote companies is welcome!
-* **Interest:** @bhagany
+* **Interest:** @bhagany @snootymonkey
 
