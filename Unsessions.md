@@ -21,7 +21,7 @@ Submission template:
 
 * **Hosted by:** @yokolet and @kf
 * **Description:** TBD
-* **Interest:**
+* **Interest:** @onbeyondlambda
 
 ---
 
@@ -46,7 +46,7 @@ Submission template:
 
 * **Hosted by:** @gfredericks_
 * **Description:** Anything from general usage intro, explanation of internals, future design discussion, depending on interest
-* **Interest:** @rbxbx @colinfleming @bhagany @xpe @danoyoung @elangoc @snootymonkey
+* **Interest:** @rbxbx @colinfleming @bhagany @xpe @danoyoung @elangoc @snootymonkey @onbeyondlambda
 
 --- 
 
@@ -62,7 +62,7 @@ Submission template:
 
 * **Hosted by:** @colinfleming
 * **Description:** Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** @elangoc @tcrawley
+* **Interest:** @elangoc @tcrawley @onbeyondlambda
 
 ---
 
