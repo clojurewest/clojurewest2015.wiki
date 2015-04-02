@@ -46,7 +46,7 @@ Submission template:
 
 * **Hosted by:** @gfredericks_
 * **Description:** Anything from general usage intro, explanation of internals, future design discussion, depending on interest
-* **Interest:** @rbxbx @colinfleming @bhagany @xpe @danoyoung @elangoc @snootymonkey @onbeyondlambda
+* **Interest:** @rbxbx @colinfleming @bhagany @xpe @danoyoung @elangoc @snootymonkey @onbeyondlambda @mel_tar
 
 --- 
 
