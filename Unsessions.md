@@ -54,7 +54,7 @@ Submission template:
 
 * **Hosted by:** @tcrawley
 * **Description:** A discussion about Immutant 2.0 features (which will be out of beta before Clojure/West), noting especially the differences with 1.x (no app server required, libraries that can be used in a plain old uberjar, etc)
-* **Interest:** @jcrossley3
+* **Interest:** @jcrossley3 @juliobarros
 
 --- 
 
