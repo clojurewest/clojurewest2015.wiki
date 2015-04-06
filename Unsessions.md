@@ -21,7 +21,7 @@ Submission template:
 
 * **Hosted by:** @yokolet and @kf
 * **Description:** TBD
-* **Interest:** @onbeyondlambda @mel_tar
+* **Interest:** @onbeyondlambda @mel_tar @duelinmarkers
 
 ---
 
