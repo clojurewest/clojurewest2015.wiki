@@ -29,7 +29,7 @@ Submission template:
 
 * **Hosted by:** @rkneufeld
 * **Description:** In this session you’ll learn the basics of Simulation Testing as we build a Simulant suite against a simple, existing application. When we’re all done, you should have a basic idea of how Simulant works, and how you would approach building a simulation test for your own system.
-* **Interest:** @eigenhombre @xpe @snootymonkey
+* **Interest:** @eigenhombre @xpe @snootymonkey @metabrogrammer
 
 ---
 
