@@ -46,7 +46,7 @@ Submission template:
 
 * **Hosted by:** @gfredericks_
 * **Description:** Anything from general usage intro, explanation of internals, future design discussion, depending on interest
-* **Interest:** @rbxbx @colinfleming @bhagany @xpe @danoyoung @elangoc @snootymonkey @onbeyondlambda @mel_tar @arrdem @camdez @attvik
+* **Interest:** @rbxbx @colinfleming @bhagany @xpe @danoyoung @elangoc @snootymonkey @onbeyondlambda @mel_tar @arrdem @camdez @attvik @bhauman
 
 --- 
 
@@ -54,7 +54,7 @@ Submission template:
 
 * **Hosted by:** @tcrawley
 * **Description:** A discussion about Immutant 2.0 features (which will be out of beta before Clojure/West), noting especially the differences with 1.x (no app server required, libraries that can be used in a plain old uberjar, etc)
-* **Interest:** @jcrossley3 @juliobarros
+* **Interest:** @jcrossley3 @juliobarros @bhauman
 
 --- 
 
@@ -62,7 +62,7 @@ Submission template:
 
 * **Hosted by:** @colinfleming
 * **Description:** Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** @elangoc @tcrawley @onbeyondlambda @danoyoung @arrdem
+* **Interest:** @elangoc @tcrawley @onbeyondlambda @danoyoung @arrdem @bhauman
 
 ---
 
