@@ -46,7 +46,7 @@ Submission template:
 
 * **Hosted by:** @gfredericks_
 * **Description:** Anything from general usage intro, explanation of internals, future design discussion, depending on interest
-* **Interest:** @rbxbx @colinfleming @bhagany @xpe @danoyoung @elangoc @snootymonkey @onbeyondlambda @mel_tar @arrdem @camdez @attvik @bhauman @0x1b
+* **Interest:** @rbxbx @colinfleming @bhagany @xpe @danoyoung @elangoc @snootymonkey @onbeyondlambda @mel_tar @arrdem @camdez @attvik @bhauman @0x1b @trptcolin
 
 --- 
 
@@ -70,5 +70,5 @@ Submission template:
 
 * **Hosted by:** [@marioaquino](https://github.com/marioaquino) ([Twitter](https://twitter.com/marioaquino))
 * **Description:** What is it like to work for a software product company that doesn't have an office? The discussion will start with an experience report from working at [Outpace](http://outpace.com) for the last year and will include a discussion of the tech involved in 100% remote-pairing, collaboration with business experts, clouds, and funny-hat parties. Experiences from developers working at other 100%-remote companies is welcome!
-* **Interest:** @bhagany @snootymonkey @mel_tar @seatongs @kf @camdez @joshheadapohl @sattvik @0x1b
+* **Interest:** @bhagany @snootymonkey @mel_tar @seatongs @kf @camdez @joshheadapohl @sattvik @0x1b @trptcolin
 
