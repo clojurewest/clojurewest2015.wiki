@@ -76,5 +76,5 @@ Submission template:
 ## [Aleph](https://github.com/ztellman/aleph)
 
 * **Hosted by:** @ztellman
-* **Description:** A new release of Aleph will be out before the conference, which allows for high-performance asynchronous networking over HTTP, TCP, and UDP.  Its stream representation can be coerced to `core.async` channels, lazy sequences, `java.io.InputStream`s, or pretty much anything else your heart desires.  It is currently responsible for handling 15-20 billion HTTP requests/day at Factual, and is also in use elsewhere.  This will be a free-form exploration of Aleph and the library ecosystem that surrounds it, including, driven by whatever the audience is most interested to hear about.
+* **Description:** Aleph allows for high-performance asynchronous networking over HTTP, TCP, and UDP.  Its stream representation can be coerced to `core.async` channels, lazy sequences, `java.io.InputStream`s, or pretty much anything else your heart desires.  The latest version is currently responsible for handling 15-20 billion HTTP requests/day at Factual, and is also in use elsewhere.  This will be a free-form exploration of Aleph and the library ecosystem that surrounds it, including, driven by whatever the audience is most interested to hear about.
 * **Interest:** 
