@@ -36,7 +36,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @bhauman
 * **Description:** An informal question and answer session, which will default to a detailed run through of figwheel's current feature set and strategies for working with it.
-* **Interest:** @mattoquist @bhagany @tcrawley @juliobarros @jcrossley3 @eigenhombre @colinfleming @xpe @elangoc
+* **Interest:** @mattoquist @bhagany @tcrawley @juliobarros @jcrossley3 @eigenhombre @colinfleming @xpe @elangoc @nodename
 
 ---
 
@@ -63,7 +63,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @colinfleming
 * **Description:** Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** @elangoc @tcrawley @onbeyondlambda @danoyoung @arrdem @bhauman
+* **Interest:** @elangoc @tcrawley @onbeyondlambda @danoyoung @arrdem @bhauman @nodename
 
 ---
 
