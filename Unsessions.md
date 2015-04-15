@@ -4,7 +4,7 @@ This wiki page is for suggestions for Clojure/West 2015 "Unsessions". Unsessions
 * Where: Embassy Suites Portland Downtown
 * Equipment: A projector will be available in each of the provided rooms. You supply the brainssss.
 
-Schedule:
+Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 | Time | Room 1 | Room 2 | Room 3 | Room 4 | 
 |--:|:--:|:--:|:--:|:--:|
