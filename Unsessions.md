@@ -2,7 +2,7 @@ This wiki page is for suggestions for Clojure/West 2015 "Unsessions". Unsessions
 
 * When: Monday April 20th, 7-10 pm (1 hour slots)
 * Where: Embassy Suites Portland Downtown
-* Equipment: A projector will be available in each of the provided rooms. You supply the brainssss.
+* Equipment: A projector and screen will be available in all rooms except Fireside.
 
 Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
