@@ -4,6 +4,14 @@ This wiki page is for suggestions for Clojure/West 2015 "Unsessions". Unsessions
 * Where: Embassy Suites Portland Downtown
 * Equipment: A projector will be available in each of the provided rooms. You supply the brainssss.
 
+Schedule:
+
+| Time | Room 1 | Room 2 | Room 3 | Room 4 | 
+|--:|:--:|:--:|:--:|:--:|
+|7:00 pm| [Simulation Testing](#simtesting) | [Immutant 2](#immutant) | ClojureBridge Q&A](#clojurebridge) | OPEN |
+|8:00 pm| [test.check](#testcheck) | [Figwheel](#figwheel) | OPEN | OPEN |
+|9:00 pm| [100% Remote Companies](#remote) | [Cursive](#cursive) | [Aleph](#aleph) | OPEN |
+
 ---
 
 <a name="clojurebridge"/>
