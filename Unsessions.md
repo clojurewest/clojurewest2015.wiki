@@ -4,19 +4,9 @@ This wiki page is for suggestions for Clojure/West 2015 "Unsessions". Unsessions
 * Where: Embassy Suites Portland Downtown
 * Equipment: A projector will be available in each of the provided rooms. You supply the brainssss.
 
-Please add topics below or note your interest for existing ones. We plan to prioritize the scheduling of rooms and times by interest. (Perhaps using an algorithm to minimize scheduling conflicts? :idea:)
-
----
-Submission template:
-
-## [TITLE]
-
-* **Hosted by:** [NAME-OR-TWITTER]
-* **Description:** [DESCRIPTION]
-* **Interest:** [LIST OF TWITTER IDS]
-
 ---
 
+<a name="clojurebridge"/>
 ## ClojureBridge Q&A
 
 * **Hosted by:** @yokolet and @kf
@@ -24,7 +14,7 @@ Submission template:
 * **Interest:** @onbeyondlambda @mel_tar @duelinmarkers
 
 ---
-
+<a name="simtesting"/>
 ## Simulation Testing: Up and Running
 
 * **Hosted by:** @rkneufeld
@@ -33,7 +23,7 @@ Submission template:
 
 ---
 
-
+<a name="figwheel"/>
 ## Working with Figwheel
 
 * **Hosted by:** @bhauman
@@ -42,6 +32,7 @@ Submission template:
 
 ---
 
+<a name="testcheck"/>
 ## test.check
 
 * **Hosted by:** @gfredericks_
@@ -50,6 +41,7 @@ Submission template:
 
 --- 
 
+<a name="immutant"/>
 ## [Immutant](http://immutant.org/) 2
 
 * **Hosted by:** @tcrawley
@@ -58,6 +50,7 @@ Submission template:
 
 --- 
 
+<a name="cursive"/>
 ## Cursive
 
 * **Hosted by:** @colinfleming
@@ -66,13 +59,14 @@ Submission template:
 
 ---
 
+<a name="remote"/>
 ## 100% Remote Companies
 
 * **Hosted by:** [@marioaquino](https://github.com/marioaquino) ([Twitter](https://twitter.com/marioaquino))
 * **Description:** What is it like to work for a software product company that doesn't have an office? The discussion will start with an experience report from working at [Outpace](http://outpace.com) for the last year and will include a discussion of the tech involved in 100% remote-pairing, collaboration with business experts, clouds, and funny-hat parties. Experiences from developers working at other 100%-remote companies is welcome!
 * **Interest:** @bhagany @snootymonkey @mel_tar @seatongs @kf @camdez @joshheadapohl @sattvik @0x1b @trptcolin @angusiguess
 
-
+<a name="aleph"/>
 ## [Aleph](https://github.com/ztellman/aleph)
 
 * **Hosted by:** @ztellman
