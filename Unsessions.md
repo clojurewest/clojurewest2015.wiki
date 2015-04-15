@@ -8,7 +8,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 | Time | Colonial Lindbergh Ballroom | Queen Marie Ballroom | Gevurtz Room | Fireside Room |
 |--:|:--:|:--:|:--:|:--:|
-|7:00 pm| [Simulation Testing](#simtesting) | [Immutant 2](#immutant) | [ClojureBridge Q&A](#clojurebridge) | OPEN |
+|7:00 pm| [Simulation Testing](#simtesting) | [Immutant 2](#immutant) | [ClojureBridge Hack Night](#clojurebridge) | OPEN |
 |8:00 pm| [test.check](#testcheck) | [Figwheel](#figwheel) | OPEN | OPEN |
 |9:00 pm| [100% Remote Companies](#remote) | [Cursive](#cursive) | [Aleph](#aleph) | OPEN |
 
