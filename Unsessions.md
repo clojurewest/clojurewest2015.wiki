@@ -6,7 +6,7 @@ This wiki page is for suggestions for Clojure/West 2015 "Unsessions". Unsessions
 
 Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
-| Time | Room 1 | Room 2 | Room 3 | Room 4 | 
+| Time | Colonial Lindbergh Ballroom | Queen Marie Ballroom | Gevurtz Room | Fireside Room |
 |--:|:--:|:--:|:--:|:--:|
 |7:00 pm| [Simulation Testing](#simtesting) | [Immutant 2](#immutant) | [ClojureBridge Q&A](#clojurebridge) | OPEN |
 |8:00 pm| [test.check](#testcheck) | [Figwheel](#figwheel) | OPEN | OPEN |
