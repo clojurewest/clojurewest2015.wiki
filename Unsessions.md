@@ -27,7 +27,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @rkneufeld
 * **Description:** In this session you’ll learn the basics of Simulation Testing as we build a Simulant suite against a simple, existing application. When we’re all done, you should have a basic idea of how Simulant works, and how you would approach building a simulation test for your own system.
-* **Interest:** @eigenhombre @xpe @snootymonkey @metabrogrammer @angusiguess @matthavener
+* **Interest:** @eigenhombre @xpe @snootymonkey @metabrogrammer @angusiguess @matthavener @rheimbuch
 
 ---
 
@@ -45,7 +45,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @gfredericks_
 * **Description:** Anything from general usage intro, explanation of internals, future design discussion, depending on interest
-* **Interest:** @rbxbx @colinfleming @bhagany @xpe @danoyoung @elangoc @snootymonkey @onbeyondlambda @mel_tar @arrdem @camdez @attvik @bhauman @0x1b @trptcolin @angusiguess @ztellman
+* **Interest:** @rbxbx @colinfleming @bhagany @xpe @danoyoung @elangoc @snootymonkey @onbeyondlambda @mel_tar @arrdem @camdez @attvik @bhauman @0x1b @trptcolin @angusiguess @ztellman @rheimbuch
 
 --- 
 
@@ -54,7 +54,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @tcrawley
 * **Description:** A discussion about Immutant 2.0 features (which will be out of beta before Clojure/West), noting especially the differences with 1.x (no app server required, libraries that can be used in a plain old uberjar, etc)
-* **Interest:** @jcrossley3 @juliobarros @bhauman @jamespbrennan
+* **Interest:** @jcrossley3 @juliobarros @bhauman @jamespbrennan @rheimbuch
 
 --- 
 
@@ -79,4 +79,4 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @ztellman
 * **Description:** Aleph allows for high-performance asynchronous networking over HTTP, TCP, and UDP.  Its stream representation can be coerced to `core.async` channels, lazy sequences, `java.io.InputStream`s, or pretty much anything else your heart desires.  The latest version is currently responsible for handling 15-20 billion HTTP requests/day at Factual, and is also in use elsewhere.  This will be a free-form exploration of Aleph and the library ecosystem that surrounds it, driven by whatever the audience is most interested to hear about.
-* **Interest:** @jamespbrennan @raspasov @matthavener @danoyoung danoyoung
+* **Interest:** @jamespbrennan @raspasov @matthavener @danoyoung danoyoung @rheimbuch
