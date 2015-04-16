@@ -9,7 +9,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 | Time | Colonial Lindbergh Ballroom | Queen Marie Ballroom | Gevurtz Room | Fireside Room |
 |--:|:--:|:--:|:--:|:--:|
 |7:00 pm| [Simulation Testing](#simtesting) | [Immutant 2](#immutant) | [ClojureBridge Hack Night](#clojurebridge) | OPEN |
-|8:00 pm| [test.check](#testcheck) | [Figwheel](#figwheel) | OPEN | OPEN |
+|8:00 pm| [test.check](#testcheck) | [Figwheel](#figwheel) | [cloxp](#cloxp) | OPEN |
 |9:00 pm| [100% Remote Companies](#remote) | [Cursive](#cursive) | [Aleph](#aleph) | OPEN |
 
 ---
@@ -74,9 +74,20 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 * **Description:** What is it like to work for a software product company that doesn't have an office? The discussion will start with an experience report from working at [Outpace](http://outpace.com) for the last year and will include a discussion of the tech involved in 100% remote-pairing, collaboration with business experts, clouds, and funny-hat parties. Experiences from developers working at other 100%-remote companies is welcome!
 * **Interest:** @bhagany @snootymonkey @mel_tar @seatongs @kf @camdez @joshheadapohl @sattvik @0x1b @trptcolin @angusiguess
 
+---
+
 <a name="aleph"/>
 ## [Aleph](https://github.com/ztellman/aleph)
 
 * **Hosted by:** @ztellman
 * **Description:** Aleph allows for high-performance asynchronous networking over HTTP, TCP, and UDP.  Its stream representation can be coerced to `core.async` channels, lazy sequences, `java.io.InputStream`s, or pretty much anything else your heart desires.  The latest version is currently responsible for handling 15-20 billion HTTP requests/day at Factual, and is also in use elsewhere.  This will be a free-form exploration of Aleph and the library ecosystem that surrounds it, driven by whatever the audience is most interested to hear about.
 * **Interest:** @jamespbrennan @raspasov @matthavener @danoyoung danoyoung @rheimbuch
+
+---
+
+<a name="cloxp"/>
+## [cloxp](http://cloxp.github.io/)
+
+* **Hosted by:** @robertkrahn
+* **Description:** cloxp is an open source development environment for Clojure that facilitates interactivity and exploration. In this session I will offer to answer questions and give demos depending on the interest of attendees.
+* **Interest:**
