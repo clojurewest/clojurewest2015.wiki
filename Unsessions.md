@@ -27,7 +27,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @rkneufeld
 * **Description:** In this session you’ll learn the basics of Simulation Testing as we build a Simulant suite against a simple, existing application. When we’re all done, you should have a basic idea of how Simulant works, and how you would approach building a simulation test for your own system.
-* **Interest:** @eigenhombre @xpe @snootymonkey @metabrogrammer @angusiguess @matthavener @rheimbuch
+* **Interest:** @eigenhombre @xpe @snootymonkey @metabrogrammer @angusiguess @matthavener @rheimbuch @solussd
 
 ---
 
@@ -36,7 +36,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @bhauman
 * **Description:** An informal question and answer session, which will default to a detailed run through of figwheel's current feature set and strategies for working with it.
-* **Interest:** @mattoquist @bhagany @tcrawley @juliobarros @jcrossley3 @eigenhombre @colinfleming @xpe @elangoc @nodename
+* **Interest:** @mattoquist @bhagany @tcrawley @juliobarros @jcrossley3 @eigenhombre @colinfleming @xpe @elangoc @nodename @solussd
 
 ---
 
