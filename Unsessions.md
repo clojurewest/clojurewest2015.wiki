@@ -16,7 +16,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 <a name="makingmusic"/>
 ## Making Music With Clojure :notes:
 
-* **Hosted by:** @dave_yarwood
+* **Hosted by:** @daveyarwood
 * **Description:** Musicians and non-musicians alike, come hang out and learn / talk shop about ways to make music involving Clojure! Dave Yarwood will give a quick lightning talk about [Alda](http://github.com/alda-lang/alda), a music programming language he's been developing in Clojure. Feel free to share any music-related things you have built with Clojure. If the mood is right, we could even do some live-coding experiments using [Overtone](http://overtone.github.io).
 * **Interest:**
 
@@ -70,7 +70,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @colinfleming
 * **Description:** Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** @elangoc @tcrawley @onbeyondlambda @danoyoung @arrdem @bhauman @nodename @robertkrahn
+* **Interest:** @elangoc @tcrawley @onbeyondlambda @danoyoung @arrdem @bhauman @nodename @robertkrahn @daveyarwood
 
 ---
 
@@ -97,4 +97,4 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @robertkrahn
 * **Description:** cloxp is an open source development environment for Clojure that facilitates interactivity and exploration. In this session I will offer to answer questions and give demos depending on the interest of attendees.
-* **Interest:** @colinfleming @boriskourt
+* **Interest:** @colinfleming @boriskourt @daveyarwood
