@@ -81,7 +81,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @ztellman
 * **Description:** Aleph allows for high-performance asynchronous networking over HTTP, TCP, and UDP.  Its stream representation can be coerced to `core.async` channels, lazy sequences, `java.io.InputStream`s, or pretty much anything else your heart desires.  The latest version is currently responsible for handling 15-20 billion HTTP requests/day at Factual, and is also in use elsewhere.  This will be a free-form exploration of Aleph and the library ecosystem that surrounds it, driven by whatever the audience is most interested to hear about.
-* **Interest:** @jamespbrennan @raspasov @matthavener @danoyoung danoyoung @rheimbuch
+* **Interest:** @jamespbrennan @raspasov @matthavener @danoyoung danoyoung @rheimbuch @colinfleming
 
 ---
 
@@ -90,4 +90,4 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @robertkrahn
 * **Description:** cloxp is an open source development environment for Clojure that facilitates interactivity and exploration. In this session I will offer to answer questions and give demos depending on the interest of attendees.
-* **Interest:**
+* **Interest:** @colinfleming
