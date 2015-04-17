@@ -63,7 +63,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @colinfleming
 * **Description:** Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** @elangoc @tcrawley @onbeyondlambda @danoyoung @arrdem @bhauman @nodename
+* **Interest:** @elangoc @tcrawley @onbeyondlambda @danoyoung @arrdem @bhauman @nodename @robertkrahn
 
 ---
 
