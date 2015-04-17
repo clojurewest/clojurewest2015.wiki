@@ -8,12 +8,19 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 | Time | Colonial Lindbergh Ballroom | Queen Marie Ballroom | Gevurtz Room | Fireside Room |
 |--:|:--:|:--:|:--:|:--:|
-|7:00 pm| [Simulation Testing](#simtesting) | [Immutant 2](#immutant) | [ClojureBridge Hack Night](#clojurebridge) | OPEN |
+|7:00 pm| [Simulation Testing](#simtesting) | [Immutant 2](#immutant) | [ClojureBridge Hack Night](#clojurebridge) | [Making Music With Clojure](#makingmusic) |
 |8:00 pm| [test.check](#testcheck) | [Figwheel](#figwheel) | [cloxp](#cloxp) | OPEN |
 |9:00 pm| [100% Remote Companies](#remote) | [Cursive](#cursive) | [Aleph](#aleph) | OPEN |
 
 ---
+<a name="makingmusic"/>
+## Making Music With Clojure
 
+* **Hosted by:** @dave_yarwood
+* **Description:** Musicians and non-musicians alike, come hang out and learn / talk shop about ways to make music involving Clojure! Dave Yarwood will give a quick lightning talk about [Alda](http://github.com/alda-lang/alda), a music programming language he's been developing in Clojure. Feel free to share any music-related things you have built with Clojure. If the mood is right, we could even do some live-coding experiments using [Overtone](http://overtone.github.io).
+* **Interest:**
+
+---
 <a name="clojurebridge"/>
 ## ClojureBridge Curriculum Hack Night
 
