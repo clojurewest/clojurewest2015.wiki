@@ -26,7 +26,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @yokolet and @kf
 * **Description:** Come! Join us! We will work on ClojureBridge curriculum <https://github.com/ClojureBridge/curriculum>, drawing apps <https://github.com/ClojureBridge/drawing> and more. You may improve those docs or samples. Also, you may add new samples for beginners. ClojureBridge curriculum team is on the way to enhance exercises so that ClojureBridge Alumni can keep studying themselves. So far, we have one here, <http://clojurebridge.github.io/community-docs/docs/exercises/caesar-cipher/> . ClojureBridge welcomes your contribution, for example, working on issues filed on each repository or writing a fresh app. If you can add quil/overtone mixed very simple apps, like, a brid shows up and chirping, that must be fun. See you at 7:00pm on Monday!
-* **Interest:** @onbeyondlambda @mel_tar @duelinmarkers
+* **Interest:** @onbeyondlambda @mel_tar @duelinmarkers @eilatann
 
 ---
 <a name="simtesting"/>
