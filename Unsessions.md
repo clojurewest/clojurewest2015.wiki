@@ -106,3 +106,5 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 * **Hosted by:** @tcrawley
 * **Description:** Clojars is a critical component of the Clojure open-source ecosystem, and is managed entirely by volunteers. In this session we will cover how to get started with the codebase, and take a look at current issues. If there's time/interest, we can get interested folks set up with local dev environments and start hacking!
 * **Interest:** 
+
+---
