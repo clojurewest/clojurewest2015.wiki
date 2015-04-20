@@ -10,7 +10,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 |--:|:--:|:--:|:--:|:--:|
 |7:00 pm| [Simulation Testing](#simtesting) | [Immutant 2](#immutant) | [ClojureBridge Hack Night](#clojurebridge) | [Making Music With Clojure](#makingmusic) |
 |8:00 pm| [test.check](#testcheck) | [Figwheel](#figwheel) | [cloxp](#cloxp) | [Contributing to Clojars](#clojars) |
-|9:00 pm| [100% Remote Companies](#remote) | [Cursive](#cursive) | [Aleph](#aleph) | OPEN |
+|9:00 pm| [100% Remote Companies](#remote) | [Cursive](#cursive) | [Aleph](#aleph) | [Infrastructure as (Clojure) code](#infrastructure) |
 
 ---
 <a name="makingmusic"/>
@@ -106,4 +106,11 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @tcrawley
 * **Description:** Clojars is a critical component of the Clojure open-source ecosystem, and is managed entirely by volunteers. In this session we will cover how to get started with the codebase, and take a look at current issues. If there's time/interest, we can get interested folks set up with local dev environments and start hacking! So if you are interested in helping out, come join us.
+* **Interest:** 
+
+<a name="infrastructure"/>
+## Infrastructure as (Clojure) code
+
+* **Hosted by:** @moocar
+* **Description:** Deployment code is seldom talked about in the Clojure community. After all, Chef, Puppet, Ansible and Salt seem to have nailed that problem. But Clojure's concurrency and data transformation power makes it ideally suited to orchestrating large deployments (like Puppet does now) and generating configuration on target nodes (like Pallet). Let's discuss the status quo.
 * **Interest:** 
