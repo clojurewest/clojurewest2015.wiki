@@ -18,7 +18,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @daveyarwood
 * **Description:** Musicians and non-musicians alike, come hang out and learn / talk shop about ways to make music involving Clojure! Dave Yarwood will give a quick lightning talk about [Alda](http://github.com/alda-lang/alda), a music programming language he's been developing in Clojure. Feel free to share any music-related things you have built with Clojure. If the mood is right, we could even do some live-coding experiments using [Overtone](http://overtone.github.io).
-* **Interest:** @alandipert @nodename
+* **Interest:** @alandipert @nodename @jhsu
 
 ---
 <a name="clojurebridge"/>
