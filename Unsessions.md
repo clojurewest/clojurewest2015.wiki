@@ -88,7 +88,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @ztellman
 * **Description:** Aleph allows for high-performance asynchronous networking over HTTP, TCP, and UDP.  Its stream representation can be coerced to `core.async` channels, lazy sequences, `java.io.InputStream`s, or pretty much anything else your heart desires.  The latest version is currently responsible for handling 30-35 billion HTTP requests/day at Factual, and is also in use elsewhere.  This will be a free-form exploration of Aleph and the library ecosystem that surrounds it, driven by whatever the audience is most interested to hear about.
-* **Interest:** @jamespbrennan @raspasov @matthavener @danoyoung @danoyoung @rheimbuch @colinfleming @boriskourt @jesse_sherlock @xpe
+* **Interest:** @jamespbrennan @raspasov @matthavener @danoyoung @rheimbuch @colinfleming @boriskourt @jesse_sherlock @xpe
 
 ---
 
