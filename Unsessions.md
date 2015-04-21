@@ -70,7 +70,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 ## Cursive
 
 * **Hosted by:** @colinfleming
-* **Description:** Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
+* **Description:** Cursive is a highly integrated extension to IntelliJ. Want to know what [Cursive](https://cursiveclojure.com/) is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
 * **Interest:** @elangoc @tcrawley @onbeyondlambda @danoyoung @arrdem @bhauman @nodename @robertkrahn @daveyarwood
 
 ---
