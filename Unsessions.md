@@ -18,7 +18,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @daveyarwood
 * **Description:** Musicians and non-musicians alike, come hang out and learn / talk shop about ways to make music involving Clojure! Dave Yarwood will give a quick lightning talk about [Alda](http://github.com/alda-lang/alda), a music programming language he's been developing in Clojure. Feel free to share any music-related things you have built with Clojure. If the mood is right, we could even do some live-coding experiments using [Overtone](http://overtone.github.io).
-* **Interest:** @alandipert @nodename @jhsu
+* **Interest:** @alandipert @nodename @jhsu @mikemiller
 
 ---
 <a name="clojurebridge"/>
@@ -79,7 +79,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** [@marioaquino](https://github.com/marioaquino) ([Twitter](https://twitter.com/marioaquino))
 * **Description:** What is it like to work for a software product company that doesn't have an office? The discussion will start with an experience report from working at [Outpace](http://outpace.com) for the last year and will include a discussion of the tech involved in 100% remote-pairing, collaboration with business experts, clouds, and funny-hat parties. Experiences from developers working at other 100%-remote companies is welcome!
-* **Interest:** @bhagany @snootymonkey @mel_tar @seatongs @kf @camdez @joshheadapohl @sattvik @0x1b @trptcolin @angusiguess @kaborso
+* **Interest:** @bhagany @snootymonkey @mel_tar @seatongs @kf @camdez @joshheadapohl @sattvik @0x1b @trptcolin @angusiguess @kaborso @mikemiller
 
 ---
 
@@ -97,7 +97,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @robertkrahn
 * **Description:** cloxp is an open source development environment for Clojure that facilitates interactivity and exploration. In this session I will offer to answer questions and give demos depending on the interest of attendees.
-* **Interest:** @colinfleming @boriskourt @daveyarwood
+* **Interest:** @colinfleming @boriskourt @daveyarwood @mikemiller
 
 ---
 
