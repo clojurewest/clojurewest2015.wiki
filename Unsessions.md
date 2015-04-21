@@ -43,6 +43,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
 * **Hosted by:** @bhauman
 * **Description:** An informal question and answer session, which will default to a detailed run through of figwheel's current feature set and strategies for working with it.
+[Figwheel](https://github.com/bhauman/lein-figwheel)  builds your ClojureScript code and hot loads it into the browser as you are coding!
 * **Interest:** @mattoquist @bhagany @tcrawley @juliobarros @jcrossley3 @eigenhombre @colinfleming @xpe @elangoc @nodename @solussd @boriskourt
 
 ---
